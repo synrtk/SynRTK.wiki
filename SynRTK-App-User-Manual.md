@@ -1,4 +1,4 @@
-SynRTK 앱에서 안드로이드 브로드캐스트 방식으로 Status / Postion / NMEA 세 종류의 데이터를 전달함
+SynRTK 앱에서 안드로이드 **브로드캐스트** 방식으로 **Status / Postion / NMEA** 세 종류의 데이터를 전달함
 
 앱 설정에서 Position과 NMEA에 대한 브로드캐스팅 여부를 설정할 수 있음
 
