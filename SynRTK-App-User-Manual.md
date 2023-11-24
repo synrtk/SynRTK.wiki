@@ -38,7 +38,7 @@ NMEA 스트링을 브로드캐스팅 함
 | :-- | :-- | :-- |
 | NMEA | string | NMEA (The National Marine Electronics Association) Message |
 
-## Receiver Example Code
+## Example Code
 
 ``` kotlin
 package com.synerex.samplebroadcastreceiver
