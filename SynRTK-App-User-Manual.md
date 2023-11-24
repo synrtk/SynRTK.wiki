@@ -1,6 +1,30 @@
 
+## 브로캐스트 방식으로 데이터를 전달함
 
-# Android Kotlin Example Code
+### Action: "com.synerex.syn_rtk.status"
+
+### Action: "com.synerex.syn_rtk.position"
+
+| Parameter | Type | Description |
+| :-- | :-- | :-- |
+| UTC | String | Universal time coordinated |
+| Latitude | string | Latitude |
+| Longitude | string | Longitude |
+| FixMode | string | No Fix, 3D, Fixed, Float |
+| SatellitesUsed | int | Number of Satellites used for Navigation |
+| AltitudeMsl | double | Altitude (above mean sea level) |
+| GeoidSeperation | double | Geoid Seperation = Alt(HAE) - Alt(MSL) |
+| AgeOfDifferentialCorrections | double | |
+| PDOP | double | Positional Dilution of Precision |
+| HDOP | double | Horizontal Dilution of Precision |
+| VDOP | double | Vertical Dilution of Precision |
+| SpeedOverGround | double | speed over ground |
+
+### Action: "com.synerex.syn_rtk.nmea"
+
+
+
+## Receiver Example Code
 
 ``` kotlin
 package com.synerex.samplebroadcastreceiver
