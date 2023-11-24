@@ -29,6 +29,11 @@ SynRTK 앱에서 **브로드캐스트** 방식으로 **Status / Postion / NMEA**
 | VDOP | double | Vertical Dilution of Precision |
 | SpeedOverGround | double | speed over ground |
 
+![image](https://github.com/synrtk/SynRTK/assets/149472847/8627b9e7-e18f-4e38-a2f2-fe71bc3b35cf)
+
+![image](https://github.com/synrtk/SynRTK/assets/149472847/d5ae708c-4680-4a99-a75f-74ec8d3031a1)
+
+
 ### 3. NMEA: "com.synerex.syn_rtk.nmea"
 * NMEA 스트링을 브로드캐스팅 함
 
