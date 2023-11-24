@@ -2,7 +2,7 @@
 
 SynRTK App 설정에서 Position Action과 NMEA Action에 대한
 
-브로드캐스팅 여부를 정할 수 있도록 할 예정임
+브로드캐스팅 여부를 설정할 수 있음
 
 ### Status Action: "com.synerex.syn_rtk.status"
 주기적으로 앱의 상태를 브로드캐스팅 함
@@ -25,7 +25,7 @@ SynRTK App 설정에서 Position Action과 NMEA Action에 대한
 | SatellitesUsed | int | Number of Satellites used for Navigation |
 | AltitudeMsl | double | Altitude (above mean sea level) |
 | GeoidSeperation | double | Geoid Seperation = Alt(HAE) - Alt(MSL) |
-| AgeOfDifferentialCorrections | double | |
+| AgeOfDifferentialCorrections | double | Age of Differential Corrections |
 | PDOP | double | Positional Dilution of Precision |
 | HDOP | double | Horizontal Dilution of Precision |
 | VDOP | double | Vertical Dilution of Precision |
@@ -34,6 +34,9 @@ SynRTK App 설정에서 Position Action과 NMEA Action에 대한
 ### NMEA Action: "com.synerex.syn_rtk.nmea"
 NMEA 스트링을 브로드캐스팅 함
 
+| Parameter | Type | Description |
+| :-- | :-- | :-- |
+| NMEA | string | NMEA (The National Marine Electronics Association) Message |
 
 ## Receiver Example Code
 
@@ -98,7 +101,7 @@ class MainActivity : AppCompatActivity() {
                             "SpeedOverGround: $SpeedOverGround\n";
                 }
                 "com.synerex.syn_rtk.nmea" -> {
-                    val nmea = intent.getStringExtra("nmea")
+                    val nmea = intent.getStringExtra("NMEA")
                     text_nmea?.text = nmea;
                 }
             }
