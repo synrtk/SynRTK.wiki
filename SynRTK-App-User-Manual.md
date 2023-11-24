@@ -1,9 +1,20 @@
+브로드캐스트 방식으로 데이터를 전달하며
 
-## 브로캐스트 방식으로 데이터를 전달함
+SynRTK App 설정에서 Position Action과 NMEA Action에 대한
 
-### Action: "com.synerex.syn_rtk.status"
+브로드캐스팅 여부를 정할 수 있도록 할 예정임
 
-### Action: "com.synerex.syn_rtk.position"
+### Status Action: "com.synerex.syn_rtk.status"
+주기적으로 앱의 상태를 브로드캐스팅 함
+
+| Parameter | Type | Description |
+| :-- | :-- | :-- |
+| USBConnected | boolean | USB Connected |
+| NTRIPConnected | boolean | NTRIP Connected |
+
+
+### Position Action: "com.synerex.syn_rtk.position"
+위치 정보를 브로드캐스팅 함
 
 | Parameter | Type | Description |
 | :-- | :-- | :-- |
@@ -20,8 +31,8 @@
 | VDOP | double | Vertical Dilution of Precision |
 | SpeedOverGround | double | speed over ground |
 
-### Action: "com.synerex.syn_rtk.nmea"
-
+### NMEA Action: "com.synerex.syn_rtk.nmea"
+NMEA 스트링을 브로드캐스팅 함
 
 
 ## Receiver Example Code
