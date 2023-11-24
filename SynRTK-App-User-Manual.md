@@ -2,7 +2,7 @@ SynRTK 앱에서 **브로드캐스트** 방식으로 **Status / Postion / NMEA**
 
 앱에서 Position과 NMEA에 대한 브로드캐스팅 여부를 설정할 수 있음
 
-### Status: "com.synerex.syn_rtk.status"
+### 1. Status: "com.synerex.syn_rtk.status"
 * 주기적으로 앱의 상태를 브로드캐스팅 함
 
 | Parameter | Type | Description |
@@ -11,7 +11,7 @@ SynRTK 앱에서 **브로드캐스트** 방식으로 **Status / Postion / NMEA**
 | NTRIPConnected | boolean | NTRIP Connected |
 
 
-### Position: "com.synerex.syn_rtk.position"
+### 2. Position: "com.synerex.syn_rtk.position"
 * 위치 정보를 브로드캐스팅 함
 
 | Parameter | Type | Description |
@@ -29,7 +29,7 @@ SynRTK 앱에서 **브로드캐스트** 방식으로 **Status / Postion / NMEA**
 | VDOP | double | Vertical Dilution of Precision |
 | SpeedOverGround | double | speed over ground |
 
-### NMEA: "com.synerex.syn_rtk.nmea"
+### 3. NMEA: "com.synerex.syn_rtk.nmea"
 * NMEA 스트링을 브로드캐스팅 함
 
 | Parameter | Type | Description |
