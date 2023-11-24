@@ -1,5 +1,3 @@
-# SynRTK App User Manual
-
 
 
 # Android Kotlin Example Code
@@ -27,7 +25,7 @@ class MainActivity : AppCompatActivity() {
     private val broad = object:BroadcastReceiver() {
         override fun onReceive(context: Context?, intent: Intent?) {
             when(intent?.action) {
-                "com.synerex.syn_rtk.connection" -> {
+                "com.synerex.syn_rtk.status" -> {
                     val usbConnected = intent.getBooleanExtra("usbConnected", false)
                     text_usb_conn?.text =
                         "USB: ${if (usbConnected) "Connected" else "Disconnected"}"
@@ -81,7 +79,7 @@ class MainActivity : AppCompatActivity() {
         text_data = findViewById(R.id.text_data)
         text_nmea = findViewById(R.id.text_nmea)
 
-        val intentFilterConn = IntentFilter("com.synerex.syn_rtk.connection")
+        val intentFilterConn = IntentFilter("com.synerex.syn_rtk.status")
         registerReceiver(broad, intentFilterConn)
 
         val intentFilterPos = IntentFilter("com.synerex.syn_rtk.position")
