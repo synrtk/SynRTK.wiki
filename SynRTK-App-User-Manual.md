@@ -22,7 +22,7 @@ SynRTK 앱에서 안드로이드 브로드캐스트 방식으로 Status / Postio
 | FixMode | string | No Fix, 3D, Fixed, Float |
 | SatellitesUsed | int | Number of Satellites used for Navigation |
 | AltitudeMsl | double | Altitude (above mean sea level) |
-| GeoidSeperation | double | Geoid Seperation = Alt(HAE) - Alt(MSL) |
+| GeoidSeperation | double | Geoid Seperation = HAE(Height Above Ellipsoid) - MSL(Mean Sea Level) |
 | AgeOfDifferentialCorrections | double | Age of Differential Corrections |
 | PDOP | double | Positional Dilution of Precision |
 | HDOP | double | Horizontal Dilution of Precision |
