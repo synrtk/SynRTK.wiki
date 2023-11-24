@@ -4,7 +4,7 @@
 
 # Android Kotlin Example Code
 
-```
+``` kotlin
 package com.synerex.samplebroadcastreceiver
 
 import android.content.BroadcastReceiver
