@@ -87,7 +87,6 @@ class MainActivity : AppCompatActivity() {
                     val VDOP = intent.getDoubleExtra("VDOP", 0.0)
                     val SpeedOverGround = intent.getDoubleExtra("SpeedOverGround", 0.0)
 
-                    //Toast.makeText(context, "Receiver app receive $string", Toast.LENGTH_LONG).show()
                     text_data?.text = "UTC: $UTC\n" +
                             "Latitude: $Latitude\n" +
                             "Longitude: $Longitude\n" +
