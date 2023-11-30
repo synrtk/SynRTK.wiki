@@ -2,7 +2,7 @@ SynRTK 앱에서 **브로드캐스트** 방식으로 **Status / Postion / NMEA**
 
 앱에서 Position과 NMEA에 대한 브로드캐스팅 여부를 설정할 수 있음
 
-### 1. Status: "com.synerex.syn_rtk.status"
+# 1. Status: "com.synerex.syn_rtk.status"
 * 주기적으로 앱의 상태를 브로드캐스팅 함
 
 | Parameter | Type | Description |
@@ -11,7 +11,7 @@ SynRTK 앱에서 **브로드캐스트** 방식으로 **Status / Postion / NMEA**
 | NTRIPConnected | boolean | NTRIP Connected |
 
 
-### 2. Position: "com.synerex.syn_rtk.position"
+# 2. Position: "com.synerex.syn_rtk.position"
 * 위치 정보를 브로드캐스팅 함
 
 | Parameter | Type | Description |
@@ -31,7 +31,7 @@ SynRTK 앱에서 **브로드캐스트** 방식으로 **Status / Postion / NMEA**
 
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/f34bdcfa-e191-42d9-b576-92241a79510e)
 
-### 3. NMEA: "com.synerex.syn_rtk.nmea"
+# 3. NMEA: "com.synerex.syn_rtk.nmea"
 * NMEA 스트링을 브로드캐스팅 함
 
 | Parameter | Type | Description |
@@ -39,7 +39,7 @@ SynRTK 앱에서 **브로드캐스트** 방식으로 **Status / Postion / NMEA**
 | NMEA | string | NMEA (The National Marine Electronics Association) Message |
 
 
-## Example Code
+# Example Code
 
 ``` kotlin
 package com.synerex.samplebroadcastreceiver
