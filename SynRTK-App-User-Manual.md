@@ -8,7 +8,7 @@
 
 # 4. Base station 탭으로 이동
 
-![image](https://github.com/synrtk/SynRTK/assets/149472847/8f8a4b25-520b-4acc-98e9-358cc47d6449)
+![image](https://github.com/synrtk/SynRTK/assets/149472847/7b5e36c4-af30-4b53-b312-cb9efba03b20)
 
 # 5. Surpad 앱 설정
 
