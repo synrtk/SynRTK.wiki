@@ -10,5 +10,8 @@
 
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/8f8a4b25-520b-4acc-98e9-358cc47d6449)
 
+# 5. Surpad 앱 설정
+
+![image](https://github.com/synrtk/SynRTK/assets/149472847/a80c654f-2432-4344-af76-8e6c340a707f)
 
 
