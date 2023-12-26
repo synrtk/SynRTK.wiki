@@ -45,11 +45,12 @@ SYN-RTK (Synerex-RTK)
 - 새 기기와 페어링 클릭  
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/c3f965d3-97f9-47d9-bc2d-c1bc7f716663)  
 - Bluetooth로 페어링 할 기기 선택 후 페어링 클릭  
+![image](https://github.com/synrtk/SynRTK/assets/149472847/06b2f509-47fa-4cb7-893c-0430c810cf92)
 ### 3.2.1 Bluetooth 클릭 -> Connect 버튼 -> Connected 확인  
 연결이 완료되면 상단 Bluetooth 표식이 녹색으로 바뀜  
 데이터가 수신되면 청색 깜빡임
-![image](https://github.com/synrtk/SynRTK/assets/149472847/06b2f509-47fa-4cb7-893c-0430c810cf92)|![image](https://github.com/synrtk/SynRTK/assets/149472847/55583eee-fdbe-4262-9557-e19a96da3a12)|![image](https://github.com/synrtk/SynRTK/assets/149472847/a7d332e1-fd9e-42c1-b671-98acf14e6dea)
----|---|---|
+![image](https://github.com/synrtk/SynRTK/assets/149472847/55583eee-fdbe-4262-9557-e19a96da3a12)|![image](https://github.com/synrtk/SynRTK/assets/149472847/a7d332e1-fd9e-42c1-b671-98acf14e6dea)|
+---|---|
 
 # 4 NTRIP 서버 연결 
 NTRIP 클릭  
