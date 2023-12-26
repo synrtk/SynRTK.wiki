@@ -1,31 +1,24 @@
 SYN-RTK (Synerex-RTK)
 # 1. App 실행
-SynRTK App을 선택하여 실행  
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/614deb83-0876-4668-a601-99698647bc4a)  
 
-
 # 2. App 설정  
-2.1 Home 화면   
+## 2.1 Home 화면에서 옵션 설정
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/d397c8a3-c5f9-4e1b-bf63-3b75f42a7b8f)  
-|제목|내용|
-|------|---|
-|Broadcast Status|현재 상태를 송출|
-|Broadcast Position|현재 위치에 대한 정보를 송출|
-|Broadcast NMEA|실시간 NMEA 데이터를 송출|
-|Connect when starting|앱 최초 실행 시, 기존 연결 정보로 연결|
-|Move back|앱 최초 실행 시, 위 옵션이 켜져서 연결이 되면, Back으로 앱을 감춤|
-|Position Log|현재 위치에 대한 정보를 보여줌|
-|NMEA Log|실시간 NMEA 데이터를 보여줌|
-|Dev Log|개발자 로그를 보여줌|  
+|제목|설정|내용|
+|------|---|---|
+|Broadcast Status|ON/OFF|USB 또는 Bluetooth, NTRIP 서버와 연결 상태를 브로드캐스팅|
+|Broadcast Position|ON/OFF|위성 신호를 수신하여 획득한 위치 정보를 브로드캐스팅|
+|Broadcast NMEA|ON/OFF|위성 신호 NMEA 데이터를 브로드캐스팅|
+|Connect when starting|ON/OFF| 앱 최초 실행 시, 기존 연결 정보로 연결|
+|Move back|ON/OFF|앱 최초 실행 시, Connect when starting 옵션 ON 이고 연결되면, Back으로 앱을 감춤|
+|Position Log|텍스트|위치 정보 로그|
+|NMEA Log|텍스트|NMEA 데이터 로그|
+|Dev Log|텍스트|개발자 로그|  
 
 
-2.2 Satellite 화면  
+## 2.2 Satellite 화면은 위성 신호 세기 및 위치 표시
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/851c1202-a21b-4987-b98e-d4dcd42c60ae)  
-|---|
-|현재 수신 중인 위성 종류,신호의 세기, 위치를 보여줌|  
-
-
-
 
 # 3. SynRTK 단말 연결
 3.1 USB를 통한 연결 (C to C)  
