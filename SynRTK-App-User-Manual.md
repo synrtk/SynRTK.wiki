@@ -4,7 +4,7 @@ SYN-RTK (Synerex-RTK)
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/db36a474-70f0-457b-9541-a6be3e99aebe)
 
 
-# 2. App 구성  
+# 2. App 설정  
 2.1 초기화면  
 ![2](https://github.com/synrtk/SynRTK/assets/149472847/39cc9182-ad7c-4e8d-8660-72d8901b71f7)  
 
@@ -40,7 +40,7 @@ SYN-RTK (Synerex-RTK)
 ![2 2 5 1](https://github.com/synrtk/SynRTK/assets/149472847/2a59495a-d621-4c32-8a79-58c01a756cdb)  
 ![2 2 5 2](https://github.com/synrtk/SynRTK/assets/149472847/83cccb76-c769-4c55-b852-b85e87d52c5f)  
 
-# 3. 연결방법
+# 3. SynRTK 단말 연결
 3.1 USB를 통한 연결 (C to C)  
 - SHR-800과 SYN-RTK 제품을 USB(C to C)를 사진과 같이 직접연결  
 ![3 1](https://github.com/synrtk/SynRTK/assets/149472847/cef48b42-c8bc-48c1-9191-f79c85cc37a6)  
@@ -68,25 +68,9 @@ SYN-RTK (Synerex-RTK)
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/a7d332e1-fd9e-42c1-b671-98acf14e6dea)
 
 
-# 4 NTRIP (보정정보) 수신  
+# 4 NTRIP 서버 연결 
 4.1 수신방법  
 - NTRIP를 클릭하여 NTRIP 서버의 주소 및 아이디, 패스워드를 후 Connect 클릭  
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/d0c16364-968f-4696-8f56-61ee5e9c2cd8)
 - 상단에 위치정보로 보정정보 수신 확인  
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/4deb7e79-c7d0-4226-8bb2-c072ad020200)
-
-
-5. 수신확인 방법  
-5.1 SampleBroadcastReceiver를 통한 확인  
-- 상위 방법을 통해 연결 후 SampleBroadcastReceiver를 클릭  
-![image](https://github.com/synrtk/SynRTK/assets/149472847/5b8c84b3-8d5d-46cb-b64a-6ac1ad301b15)
-- 연결상태, 시각, 위경도, FixMode, NMEA 데이터 등을 한눈에 확인 할 수 있음  
-![image](https://github.com/synrtk/SynRTK/assets/149472847/10b9162c-2c49-49ff-961e-4d325c2ef2c0)
-
-
-
-
-
-
-
-
