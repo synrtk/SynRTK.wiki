@@ -7,9 +7,9 @@ SYN-RTK (Synerex-RTK)
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/d397c8a3-c5f9-4e1b-bf63-3b75f42a7b8f)  
 |옵션|값|설명|
 |------|---|---|
-|Broadcast Status|ON/OFF|USB 또는 Bluetooth, NTRIP 서버와 연결 상태를 브로드캐스팅|
-|Broadcast Position|ON/OFF|위성 신호를 수신하여 획득한 위치 정보를 브로드캐스팅|
-|Broadcast NMEA|ON/OFF|위성 신호 NMEA 데이터를 브로드캐스팅|
+|Broadcast Status|ON/OFF|USB 또는 Bluetooth, NTRIP 서버와 연결 상태 브로드캐스팅|
+|Broadcast Position|ON/OFF|위성 신호를 수신하여 획득한 위치 정보 브로드캐스팅|
+|Broadcast NMEA|ON/OFF|위성 신호 NMEA 데이터 브로드캐스팅|
 |Connect when starting|ON/OFF| 앱 최초 실행 시, 기존 연결 정보로 연결|
 |Move back|ON/OFF|앱 최초 실행 시, Connect when starting 옵션 ON 이고 연결되면, Back으로 앱을 감춤|
 |Position Log|텍스트|위치 정보 로그|
