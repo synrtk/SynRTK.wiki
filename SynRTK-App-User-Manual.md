@@ -40,7 +40,8 @@ Bluetooth로 태블릿과 SYN-RTK 단말 연결
 최초 연결 시 먼저 테블릿에 SynRTK 단말을 페어링시킴  
 Bluetooth 클릭 후 Bluetooth 설정의 Open 클릭하여 진행 (또는 직접 안드로이드 단말의 블루투스 설정에서 페어링 진행)  
   
-![image](https://github.com/synrtk/SynRTK/assets/149472847/8d9986b1-4c25-4029-b49b-70c6683a75be)|![image](https://github.com/synrtk/SynRTK/assets/149472847/c3f965d3-97f9-47d9-bc2d-c1bc7f716663)|![image](https://github.com/synrtk/SynRTK/assets/149472847/06b2f509-47fa-4cb7-893c-0430c810cf92)  
+![image](https://github.com/synrtk/SynRTK/assets/149472847/8d9986b1-4c25-4029-b49b-70c6683a75be)|![image](https://github.com/synrtk/SynRTK/assets/149472847/c3f965d3-97f9-47d9-bc2d-c1bc7f716663)|![image](https://github.com/synrtk/SynRTK/assets/149472847/06b2f509-47fa-4cb7-893c-0430c810cf92)|
+---|---|---|
 
 ### 3.2.2 Bluetooth 클릭 -> Connect 버튼 -> Connected 확인  
 연결이 완료되면 상단 Bluetooth 표식이 녹색으로 바뀜  
