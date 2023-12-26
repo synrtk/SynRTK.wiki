@@ -1,59 +1,53 @@
 SYN-RTK (Synerex-RTK)
 # 1. App 실행
-메뉴 -> SynRTK 어플을 선택하여 실행  
-![image](https://github.com/synrtk/SynRTK/assets/149472847/db36a474-70f0-457b-9541-a6be3e99aebe)
+SynRTK App을 선택하여 실행  
+![image](https://github.com/synrtk/SynRTK/assets/149472847/614deb83-0876-4668-a601-99698647bc4a)  
 
 
 # 2. App 설정  
-2.1 초기화면  
-![2](https://github.com/synrtk/SynRTK/assets/149472847/39cc9182-ad7c-4e8d-8660-72d8901b71f7)  
+2.1 Home 화면   
+![image](https://github.com/synrtk/SynRTK/assets/149472847/d397c8a3-c5f9-4e1b-bf63-3b75f42a7b8f)  
+|제목|내용|
+|------|---|
+|Broadcast Status|현재 상태를 송출|
+|Broadcast Position|현재 위치에 대한 정보를 송출|
+|Broadcast NMEA|실시간 NMEA 데이터를 송출|
+|Connect when starting|앱 최초 실행 시, 기존 연결 정보로 연결|
+|Move back|앱 최초 실행 시, 위 옵션이 켜져서 연결이 되면, Back으로 앱을 감춤|
+|Position Log|현재 위치에 대한 정보를 보여줌|
+|NMEA Log|실시간 NMEA 데이터를 보여줌|
+|Dev Log|연결에 대한 정보를 기록하여 보여줌|  
 
-2.2 세부설명  
-2.2.1 연결 관련  
-- USB 연결, Bluetooth 연결, NTRIP 서버 연결을 할 수 있음.  
-![2 2 1](https://github.com/synrtk/SynRTK/assets/149472847/ba17d137-b727-4418-8085-3f229975252c)  
 
-2.2.2 Broadcast 관련
-- Broadcast Status (상태 수신)  
-![status](https://github.com/synrtk/SynRTK/assets/149472847/848aed24-a095-4264-a4e0-5b2fca98edf8)  
+2.1.2 Satellite 화면  
+![image](https://github.com/synrtk/SynRTK/assets/149472847/851c1202-a21b-4987-b98e-d4dcd42c60ae)  
+현재 수신 중인 위성 종류, 위치를 보여줌
 
-- Broadcast Position (위치 수신)  
-![Position](https://github.com/synrtk/SynRTK/assets/149472847/4f951de7-6bf0-4c3c-9423-16e34905e6e1)  
 
-- Broadcast NMEA (NMEA 데이터 수신)  
-![NMEA](https://github.com/synrtk/SynRTK/assets/149472847/26800752-c0a1-4c24-9759-1cb70be20b19)
 
-2.2.3 실행 관련
-- Connect when starting (App 실행시 자동 연결 여부)  
-![2 2 3 1](https://github.com/synrtk/SynRTK/assets/149472847/93b3ecb2-b6d6-4228-b565-1be2325bb555)  
 
-- Move back (연결시 자동으로 홈 이동 기능)  
-![2 2 3 2](https://github.com/synrtk/SynRTK/assets/149472847/dc0c37c8-3692-4977-b283-7ee5e161b969)  
+2.2 App 사용 설명  
+- App 설치, 실행 후 권한 요청들에 대해 모두 허용
+- USB 권한의 경우, "항상 허용" 선택하여 허용  
+![image](https://github.com/synrtk/SynRTK/assets/149472847/5b4b18e0-082d-4751-9ae4-9a998411ebf7)  
 
-2.2.4 Log data 관련
-- Position Log (위치에 대한 정보)  
-![2 2 4 1](https://github.com/synrtk/SynRTK/assets/149472847/a2db0118-c49e-46ff-97e3-8ab4f55c2195)  
-![2 2 4 2](https://github.com/synrtk/SynRTK/assets/149472847/df1a6a88-caca-439c-9922-11668fddbf60)  
 
-2.2.5 NMEA Log 관련
-- NMEA 데이터의 텍스트 형식으로 전송되는 화면을 볼 수 있음.  
-![2 2 5 1](https://github.com/synrtk/SynRTK/assets/149472847/2a59495a-d621-4c32-8a79-58c01a756cdb)  
-![2 2 5 2](https://github.com/synrtk/SynRTK/assets/149472847/83cccb76-c769-4c55-b852-b85e87d52c5f)  
 
 # 3. SynRTK 단말 연결
 3.1 USB를 통한 연결 (C to C)  
 - SHR-800과 SYN-RTK 제품을 USB(C to C)를 사진과 같이 직접연결  
 ![3 1](https://github.com/synrtk/SynRTK/assets/149472847/cef48b42-c8bc-48c1-9191-f79c85cc37a6)  
 
+
 - USB 클릭  
 ![3 1 2](https://github.com/synrtk/SynRTK/assets/149472847/43f70510-9287-43a5-a3a4-a85498858638)  
 
 - Connect 버튼을 클릭하여 연결  
-![3 1 3](https://github.com/synrtk/SynRTK/assets/149472847/829b4ae4-7d2a-4a18-987b-c2acda3e2ee8)  
+![image](https://github.com/synrtk/SynRTK/assets/149472847/2dd6369e-58ba-428a-99ff-151c43ce97b9)    
 
 - 연결완료 사진 (상단에 USB 표식에 녹색등 확인)  
-![3 1 4](https://github.com/synrtk/SynRTK/assets/149472847/813235a5-ba5e-4337-a21d-b9217207fe7a)  
-
+![image](https://github.com/synrtk/SynRTK/assets/149472847/57647ce5-2d7a-4cc8-b440-5e94dd5a4743)  
+  
 # 3.2 Bluetooth를 통한 연결  
 - App을 실행시켜 Bluetooth를 실행 (SHR-800 Bluetooth가 실행되어 있어야 함)  
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/8d9986b1-4c25-4029-b49b-70c6683a75be)  
@@ -70,7 +64,9 @@ SYN-RTK (Synerex-RTK)
 
 # 4 NTRIP 서버 연결 
 4.1 수신방법  
-- NTRIP를 클릭하여 NTRIP 서버의 주소 및 아이디, 패스워드를 후 Connect 클릭  
-![image](https://github.com/synrtk/SynRTK/assets/149472847/d0c16364-968f-4696-8f56-61ee5e9c2cd8)
+- URL/계정/마운트포인트는 입력된 대로 "Connect"만 클릭하여 연결  
+- (주의: NTRIP은 두 단말에서 동시에 같은 계정 사용 못함)  
+![image](https://github.com/synrtk/SynRTK/assets/149472847/d0c16364-968f-4696-8f56-61ee5e9c2cd8)  
+
 - 상단에 위치정보로 보정정보 수신 확인  
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/4deb7e79-c7d0-4226-8bb2-c072ad020200)
