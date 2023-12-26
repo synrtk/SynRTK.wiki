@@ -1,11 +1,11 @@
 SYN-RTK (Synerex-RTK)
 # 1. App 실행
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/614deb83-0876-4668-a601-99698647bc4a)  
-
-# 2. App 설정  
-## 2.1 Home 화면에서 옵션 설정
+실행 후 권한 요청들에 대해 모두 허용  
+# 2. 옵션 설정  
+## 2.1 Home 화면 - 옵션 설정
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/d397c8a3-c5f9-4e1b-bf63-3b75f42a7b8f)  
-|제목|설정|내용|
+|옵션|값|설명|
 |------|---|---|
 |Broadcast Status|ON/OFF|USB 또는 Bluetooth, NTRIP 서버와 연결 상태를 브로드캐스팅|
 |Broadcast Position|ON/OFF|위성 신호를 수신하여 획득한 위치 정보를 브로드캐스팅|
@@ -17,17 +17,12 @@ SYN-RTK (Synerex-RTK)
 |Dev Log|텍스트|개발자 로그|  
 
 
-## 2.2 Satellite 화면은 위성 신호 세기 및 위치 표시
+## 2.2 Satellite 화면 - 위성 신호 세기 / 위치 표시
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/851c1202-a21b-4987-b98e-d4dcd42c60ae)  
 
 # 3. SynRTK 단말 연결
 ## 3.1 USB로 테블릿과 SYN-RTK 단말 연결 (USB-C to USB-C)  
-![image](https://github.com/synrtk/SynRTK/assets/149472847/27ad11f7-2dcc-4ad4-9be2-20564c4966e8)
-
-### 3.1.2  최초연결 시    
->  App 설치, 실행 후 권한 요청들에 대해 모두 허용  
->  USB 권한의 경우, "항상 허용" 선택하여 허용 
-
+### 3.1.1  최초 연결 시 권한 요청에 대해 "항상 허용" 선택하여 허용
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/5b4b18e0-082d-4751-9ae4-9a998411ebf7)  
 
 ### 3.1.2 USB 클릭 -> Connect 버튼 -> Connected 확인
@@ -36,16 +31,19 @@ SYN-RTK (Synerex-RTK)
 ![3 1 2](https://github.com/synrtk/SynRTK/assets/149472847/43f70510-9287-43a5-a3a4-a85498858638)|![image](https://github.com/synrtk/SynRTK/assets/149472847/2dd6369e-58ba-428a-99ff-151c43ce97b9)|![image](https://github.com/synrtk/SynRTK/assets/149472847/57647ce5-2d7a-4cc8-b440-5e94dd5a4743)|  
 ---|---|---|
 
-# 3.2 Bluetooth로 태블릿과 SYN-RTK 단말 연결
+# 3.2 Bluetooth로 태블릿과 SYN-RTK 단말 연결 (옵션)
+USB 대신 Bluetooth로 연결 가능  
+테블릿에 SynRTK 단말을 페어링시킴  
 - App을 실행시켜 Bluetooth를 실행 (태블릿 Bluetooth가 실행되어 있어야 함)  
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/8d9986b1-4c25-4029-b49b-70c6683a75be)  
 
-- 최초연결 시  
+## 3.2.1- 최초연결 시  
 > 새 기기와 페어링 사용  
 - 새 기기와 페어링 클릭  
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/c3f965d3-97f9-47d9-bc2d-c1bc7f716663)  
 - Bluetooth로 페어링 할 기기 선택 후 페어링 클릭  
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/06b2f509-47fa-4cb7-893c-0430c810cf92)
+
 ### 3.2.1 Bluetooth 클릭 -> Connect 버튼 -> Connected 확인  
 연결이 완료되면 상단 Bluetooth 표식이 녹색으로 바뀜  
 데이터가 수신되면 청색 깜빡임
