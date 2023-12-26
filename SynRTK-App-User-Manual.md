@@ -21,7 +21,9 @@ SYN-RTK (Synerex-RTK)
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/851c1202-a21b-4987-b98e-d4dcd42c60ae)  
 
 # 3. SynRTK 단말 연결
-## 3.1 USB로 테블릿과 SYN-RTK 단말 연결 (USB-C to USB-C)  
+## 3.1 USB로 연결 (선택1) 
+USB로 테블릿과 SYN-RTK 단말 연결 (USB-C to USB-C)  
+
 ### 3.1.1  최초 연결 시 권한 요청에 대해 "항상 허용" 선택하여 허용
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/5b4b18e0-082d-4751-9ae4-9a998411ebf7)  
 
@@ -31,29 +33,25 @@ SYN-RTK (Synerex-RTK)
 ![3 1 2](https://github.com/synrtk/SynRTK/assets/149472847/43f70510-9287-43a5-a3a4-a85498858638)|![image](https://github.com/synrtk/SynRTK/assets/149472847/2dd6369e-58ba-428a-99ff-151c43ce97b9)|![image](https://github.com/synrtk/SynRTK/assets/149472847/57647ce5-2d7a-4cc8-b440-5e94dd5a4743)|  
 ---|---|---|
 
-# 3.2 Bluetooth로 태블릿과 SYN-RTK 단말 연결 (옵션)
-USB 대신 Bluetooth로 연결 가능  
-테블릿에 SynRTK 단말을 페어링시킴  
-- App을 실행시켜 Bluetooth를 실행 (태블릿 Bluetooth가 실행되어 있어야 함)  
-![image](https://github.com/synrtk/SynRTK/assets/149472847/8d9986b1-4c25-4029-b49b-70c6683a75be)  
+# 3.2 Bluetooth로 연결 (선택2)
+Bluetooth로 태블릿과 SYN-RTK 단말 연결  
 
-## 3.2.1- 최초연결 시  
-> 새 기기와 페어링 사용  
-- 새 기기와 페어링 클릭  
-![image](https://github.com/synrtk/SynRTK/assets/149472847/c3f965d3-97f9-47d9-bc2d-c1bc7f716663)  
-- Bluetooth로 페어링 할 기기 선택 후 페어링 클릭  
-![image](https://github.com/synrtk/SynRTK/assets/149472847/06b2f509-47fa-4cb7-893c-0430c810cf92)
+## 3.2.1 SynRTK 단말 블루투스 페어링
+최초 연결 시 먼저 테블릿에 SynRTK 단말을 페어링시킴  
+Bluetooth 클릭 후 Bluetooth 설정의 Open 클릭하여 진행 (또는 직접 안드로이드 단말의 블루투스 설정에서 페어링 진행)  
+  
+![image](https://github.com/synrtk/SynRTK/assets/149472847/8d9986b1-4c25-4029-b49b-70c6683a75be)|![image](https://github.com/synrtk/SynRTK/assets/149472847/c3f965d3-97f9-47d9-bc2d-c1bc7f716663)|![image](https://github.com/synrtk/SynRTK/assets/149472847/06b2f509-47fa-4cb7-893c-0430c810cf92)  
 
-### 3.2.1 Bluetooth 클릭 -> Connect 버튼 -> Connected 확인  
+### 3.2.2 Bluetooth 클릭 -> Connect 버튼 -> Connected 확인  
 연결이 완료되면 상단 Bluetooth 표식이 녹색으로 바뀜  
 데이터가 수신되면 청색 깜빡임
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/55583eee-fdbe-4262-9557-e19a96da3a12)|![image](https://github.com/synrtk/SynRTK/assets/149472847/a7d332e1-fd9e-42c1-b671-98acf14e6dea)|
 ---|---|
 
 # 4 NTRIP 서버 연결 
-NTRIP 클릭  
--> URL/계정/마운트포인트는 입력된 대로 "Connect"만 클릭하여 연결  
--> RTK 상태 Fixed로 바뀌는 것 확인  
-(주의: NTRIP은 두 단말에서 동시에 같은 계정 사용 못함)
+### NTRIP 클릭
+### -> URL/계정/마운트포인트는 입력된 대로 "Connect"만 클릭하여 연결  
+### -> RTK 상태 Fixed로 바뀌는 것 확인  
+### (주의: 두 단말에서 동시에 같은 계정 사용할 수 없음)
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/d0c16364-968f-4696-8f56-61ee5e9c2cd8)|![image](https://github.com/synrtk/SynRTK/assets/149472847/4deb7e79-c7d0-4226-8bb2-c072ad020200)
 ---|---|
