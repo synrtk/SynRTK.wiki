@@ -21,24 +21,23 @@ SYN-RTK (Synerex-RTK)
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/851c1202-a21b-4987-b98e-d4dcd42c60ae)  
 
 # 3. SynRTK 단말 연결
-3.1 USB를 통한 연결 (C to C)  
-- SHR-800과 SYN-RTK 제품을 USB(C to C)를 사진과 같이 직접연결  
-![image](https://github.com/synrtk/SynRTK/assets/149472847/53a8b2b8-ea6c-454e-a2df-ad270e22252f)  
- 
+## 3.1 USB로 테블릿과 SYN-RTK 단말 연결 (USB-C to USB-C)  
+![image](https://github.com/synrtk/SynRTK/assets/149472847/27ad11f7-2dcc-4ad4-9be2-20564c4966e8)
 
-- 최초연결 시    
+### 3.1.2  최초연결 시    
 >  App 설치, 실행 후 권한 요청들에 대해 모두 허용  
 >  USB 권한의 경우, "항상 허용" 선택하여 허용 
 
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/5b4b18e0-082d-4751-9ae4-9a998411ebf7)  
 
-- USB 클릭  
+### 3.1.2 USB 클릭 -> Connect 버튼 -> Connected 확인
+연결이 완료되면 상단 USB 표식이 녹색으로 바뀜  
+데이터가 수신되면 청색 깜빡임
+
 ![3 1 2](https://github.com/synrtk/SynRTK/assets/149472847/43f70510-9287-43a5-a3a4-a85498858638)  
 
-- Connect 버튼을 클릭하여 연결  
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/2dd6369e-58ba-428a-99ff-151c43ce97b9)    
 
-- 연결완료 사진 (상단에 USB 표식에 녹색등 확인)  
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/57647ce5-2d7a-4cc8-b440-5e94dd5a4743)  
   
 # 3.2 Bluetooth를 통한 연결  
