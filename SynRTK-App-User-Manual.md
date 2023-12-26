@@ -33,10 +33,10 @@ USB로 테블릿과 SYN-RTK 단말 연결 (USB-C to USB-C)
 ![3 1 2](https://github.com/synrtk/SynRTK/assets/149472847/43f70510-9287-43a5-a3a4-a85498858638)|![image](https://github.com/synrtk/SynRTK/assets/149472847/2dd6369e-58ba-428a-99ff-151c43ce97b9)|![image](https://github.com/synrtk/SynRTK/assets/149472847/57647ce5-2d7a-4cc8-b440-5e94dd5a4743)|  
 ---|---|---|
 
-# 3.2 Bluetooth로 연결 (선택2)
+## 3.2 Bluetooth로 연결 (선택2)
 Bluetooth로 태블릿과 SYN-RTK 단말 연결  
 
-## 3.2.1 SynRTK 단말 블루투스 페어링
+### 3.2.1 SynRTK 단말 블루투스 페어링
 최초 연결 시 먼저 테블릿에 SynRTK 단말을 페어링시킴  
 Bluetooth 클릭 후 Bluetooth 설정의 Open 클릭하여 진행 (또는 직접 안드로이드 단말의 블루투스 설정에서 페어링 진행)  
   
