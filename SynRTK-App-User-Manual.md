@@ -33,15 +33,11 @@ SYN-RTK (Synerex-RTK)
 ### 3.1.2 USB 클릭 -> Connect 버튼 -> Connected 확인
 연결이 완료되면 상단 USB 표식이 녹색으로 바뀜  
 데이터가 수신되면 청색 깜빡임
+![3 1 2](https://github.com/synrtk/SynRTK/assets/149472847/43f70510-9287-43a5-a3a4-a85498858638)|![image](https://github.com/synrtk/SynRTK/assets/149472847/2dd6369e-58ba-428a-99ff-151c43ce97b9)|![image](https://github.com/synrtk/SynRTK/assets/149472847/57647ce5-2d7a-4cc8-b440-5e94dd5a4743)|  
+---|---|---|
 
-![3 1 2](https://github.com/synrtk/SynRTK/assets/149472847/43f70510-9287-43a5-a3a4-a85498858638)  
-
-![image](https://github.com/synrtk/SynRTK/assets/149472847/2dd6369e-58ba-428a-99ff-151c43ce97b9)    
-
-![image](https://github.com/synrtk/SynRTK/assets/149472847/57647ce5-2d7a-4cc8-b440-5e94dd5a4743)  
-  
-# 3.2 Bluetooth를 통한 연결  
-- App을 실행시켜 Bluetooth를 실행 (SHR-800 Bluetooth가 실행되어 있어야 함)  
+# 3.2 Bluetooth로 태블릿과 SYN-RTK 단말 연결
+- App을 실행시켜 Bluetooth를 실행 (태블릿 Bluetooth가 실행되어 있어야 함)  
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/8d9986b1-4c25-4029-b49b-70c6683a75be)  
 
 - 최초연결 시  
@@ -49,12 +45,11 @@ SYN-RTK (Synerex-RTK)
 - 새 기기와 페어링 클릭  
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/c3f965d3-97f9-47d9-bc2d-c1bc7f716663)  
 - Bluetooth로 페어링 할 기기 선택 후 페어링 클릭  
-![image](https://github.com/synrtk/SynRTK/assets/149472847/06b2f509-47fa-4cb7-893c-0430c810cf92)
-- App으로 다시 돌아와 Bluetooth를 클릭하여 페어링 여부를 확인 후 Connect 버튼을 눌러 연결  
-![image](https://github.com/synrtk/SynRTK/assets/149472847/55583eee-fdbe-4262-9557-e19a96da3a12)
-- 연결완료: 상단 Bluetooth 아이콘 깜빡임, Connected 확인  
-![image](https://github.com/synrtk/SynRTK/assets/149472847/a7d332e1-fd9e-42c1-b671-98acf14e6dea)
-
+# 3.2.1 Bluetooth 클릭 -> Connect 버튼 -> Connected 확인  
+연결이 완료되면 상단 Bluetooth 표식이 녹색으로 바뀜  
+데이터가 수신되면 청색 깜빡임
+![image](https://github.com/synrtk/SynRTK/assets/149472847/06b2f509-47fa-4cb7-893c-0430c810cf92)|![image](https://github.com/synrtk/SynRTK/assets/149472847/55583eee-fdbe-4262-9557-e19a96da3a12)|![image](https://github.com/synrtk/SynRTK/assets/149472847/a7d332e1-fd9e-42c1-b671-98acf14e6dea)
+---|---|---|
 
 # 4 NTRIP 서버 연결 
 4.1 수신방법  
