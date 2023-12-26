@@ -52,10 +52,9 @@ SYN-RTK (Synerex-RTK)
 ---|---|---|
 
 # 4 NTRIP 서버 연결 
-4.1 수신방법  
-- URL/계정/마운트포인트는 입력된 대로 "Connect"만 클릭하여 연결  
-- (주의: NTRIP은 두 단말에서 동시에 같은 계정 사용 못함)  
-![image](https://github.com/synrtk/SynRTK/assets/149472847/d0c16364-968f-4696-8f56-61ee5e9c2cd8)  
-
-- 상단에 위치정보로 보정정보 수신 확인  
-![image](https://github.com/synrtk/SynRTK/assets/149472847/4deb7e79-c7d0-4226-8bb2-c072ad020200)
+NTRIP 클릭  
+-> URL/계정/마운트포인트는 입력된 대로 "Connect"만 클릭하여 연결  
+-> RTK 상태 Fixed로 바뀌는 것 확인  
+(주의: NTRIP은 두 단말에서 동시에 같은 계정 사용 못함)
+![image](https://github.com/synrtk/SynRTK/assets/149472847/d0c16364-968f-4696-8f56-61ee5e9c2cd8)|![image](https://github.com/synrtk/SynRTK/assets/149472847/4deb7e79-c7d0-4226-8bb2-c072ad020200)
+---|---|
