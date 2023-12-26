@@ -16,28 +16,28 @@ SynRTK App을 선택하여 실행
 |Move back|앱 최초 실행 시, 위 옵션이 켜져서 연결이 되면, Back으로 앱을 감춤|
 |Position Log|현재 위치에 대한 정보를 보여줌|
 |NMEA Log|실시간 NMEA 데이터를 보여줌|
-|Dev Log|연결에 대한 정보를 기록하여 보여줌|  
+|Dev Log|개발자 로그를 보여줌|  
 
 
-2.1.2 Satellite 화면  
+2.2 Satellite 화면  
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/851c1202-a21b-4987-b98e-d4dcd42c60ae)  
-현재 수신 중인 위성 종류, 위치를 보여줌
+|---|
+|현재 수신 중인 위성 종류,신호의 세기, 위치를 보여줌|  
 
-
-
-
-2.2 App 사용 설명  
-- App 설치, 실행 후 권한 요청들에 대해 모두 허용
-- USB 권한의 경우, "항상 허용" 선택하여 허용  
-![image](https://github.com/synrtk/SynRTK/assets/149472847/5b4b18e0-082d-4751-9ae4-9a998411ebf7)  
 
 
 
 # 3. SynRTK 단말 연결
 3.1 USB를 통한 연결 (C to C)  
 - SHR-800과 SYN-RTK 제품을 USB(C to C)를 사진과 같이 직접연결  
-![3 1](https://github.com/synrtk/SynRTK/assets/149472847/cef48b42-c8bc-48c1-9191-f79c85cc37a6)  
+![image](https://github.com/synrtk/SynRTK/assets/149472847/53a8b2b8-ea6c-454e-a2df-ad270e22252f)  
+ 
 
+- 최초연결 시    
+>  App 설치, 실행 후 권한 요청들에 대해 모두 허용  
+>  USB 권한의 경우, "항상 허용" 선택하여 허용 
+
+![image](https://github.com/synrtk/SynRTK/assets/149472847/5b4b18e0-082d-4751-9ae4-9a998411ebf7)  
 
 - USB 클릭  
 ![3 1 2](https://github.com/synrtk/SynRTK/assets/149472847/43f70510-9287-43a5-a3a4-a85498858638)  
@@ -52,6 +52,8 @@ SynRTK App을 선택하여 실행
 - App을 실행시켜 Bluetooth를 실행 (SHR-800 Bluetooth가 실행되어 있어야 함)  
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/8d9986b1-4c25-4029-b49b-70c6683a75be)  
 
+- 최초연결 시  
+> 새 기기와 페어링 사용  
 - 새 기기와 페어링 클릭  
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/c3f965d3-97f9-47d9-bc2d-c1bc7f716663)  
 - Bluetooth로 페어링 할 기기 선택 후 페어링 클릭  
