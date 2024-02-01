@@ -1,6 +1,6 @@
-SynRTK 앱에서 **브로드캐스트** 방식으로 **Status / Postion / NMEA** 세 종류의 데이터를 전달함
+**Broadcast** 로 **Status / Postion / NMEA** 세 종류의 데이터를 전달
 
-앱에서 Position과 NMEA에 대한 브로드캐스팅 여부를 설정할 수 있음
+**Broadcast** 로 **Control** 데이터를 수신하여 연결 제어
 
 # 1. Status: "com.synerex.syn_rtk.status"
 * 주기적으로 앱의 상태를 브로드캐스팅 함
