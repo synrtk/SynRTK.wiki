@@ -1,6 +1,6 @@
-**Broadcast** 로 **Status / Postion / NMEA** 세 종류의 데이터를 전달
+**Status / Postion / NMEA** 세 종류의 데이터를 **Broadcast** 로 전달
 
-**Broadcast** 로 **Control** 데이터를 수신하여 연결 제어
+**Control** 데이터를 **Broadcast** 로 수신하여 연결 제어
 
 # 1. Status: "com.synerex.syn_rtk.status"
 * 주기적으로 앱의 상태를 브로드캐스팅 함
