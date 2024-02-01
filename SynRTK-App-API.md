@@ -38,6 +38,13 @@
 | :-- | :-- | :-- |
 | NMEA | string | NMEA (The National Marine Electronics Association) Message |
 
+# 4. Control: "com.synerex.syn_rtk.control"
+수신 데이터에 따른 연결 제어
+
+| Parameter | Type | Description |
+| :-- | :-- | :-- |
+| ConnectToUSBAndNTRIP| boolean | Connect to USB & NTRIP (true) or disconnect from USB & NTRIP (false) |
+| ConnectWhenUSBPluggedInOptionOn| boolean | Set the "ConnectWhenUSBPluggedIn" option as true or false |
 
 # Example Code
 
