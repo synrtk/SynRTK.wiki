@@ -11,7 +11,7 @@ SYN-RTK (Synerex-RTK)
 |Broadcast Position|ON/OFF|위성 신호를 수신하여 획득한 위치 정보 브로드캐스팅|
 |Broadcast NMEA|ON/OFF|위성 신호 NMEA 데이터 브로드캐스팅|
 |Connect when starting|ON/OFF| 앱 최초 실행 시, 기존 연결 정보로 연결|
-|Move back|ON/OFF|앱 최초 실행 시, Connect when starting 옵션 ON 이고 연결되면, Back으로 앱을 감춤|
+|Move back|ON/OFF|Connect when starting 옵션 ON 이고 연결되면, Back으로 앱을 감춤|
 |Position Log|텍스트|위치 정보 로그|
 |NMEA Log|텍스트|NMEA 데이터 로그|
 |Dev Log|텍스트|개발자 로그|  
