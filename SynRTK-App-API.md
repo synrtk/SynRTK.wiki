@@ -9,7 +9,7 @@
 | :-- | :-- | :-- |
 | USBConnected | boolean | USB Connected |
 | NTRIPConnected | boolean | NTRIP Connected |
-
+| BluetoothConnected| boolean | Bluetooth Connected |
 
 # 2. Position: "com.synerex.syn_rtk.position"
 * 위치 정보를 브로드캐스팅 함
@@ -72,11 +72,11 @@ class MainActivity : AppCompatActivity() {
         override fun onReceive(context: Context?, intent: Intent?) {
             when(intent?.action) {
                 "com.synerex.syn_rtk.status" -> {
-                    val usbConnected = intent.getBooleanExtra("usbConnected", false)
+                    val usbConnected = intent.getBooleanExtra("USBConnected", false)
                     text_usb_conn?.text =
                         "USB: ${if (usbConnected) "Connected" else "Disconnected"}"
 
-                    val ntripConnected = intent.getBooleanExtra("ntripConnected", false)
+                    val ntripConnected = intent.getBooleanExtra("NTRIPConnected", false)
                     text_ntrip_conn?.text =
                         "NTRIP: ${if (ntripConnected) "Connected" else "Disconnected"}"
                 }
