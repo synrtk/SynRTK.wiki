@@ -9,7 +9,6 @@
 | :-- | :-- | :-- |
 | USBConnected | boolean | USB Connected |
 | NTRIPConnected | boolean | NTRIP Connected |
-| BluetoothConnected| boolean | Bluetooth Connected |
 
 # 2. Position: "com.synerex.syn_rtk.position"
 * 위치 정보를 브로드캐스팅 함
