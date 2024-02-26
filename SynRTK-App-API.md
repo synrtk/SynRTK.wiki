@@ -3,10 +3,12 @@
 **Control** 데이터를 **Broadcast** 로 수신하여 연결 제어
 
 # 1. Status: "com.synerex.syn_rtk.status"
-* 주기적으로 앱의 상태를 브로드캐스팅 함
+* 연결 요청 시 주기적으로 USBConnected 등 Connection 상태를 브로드캐스팅 함
+* IsRunning 수신 시 응답으로 Running 한번 브로드캐스트
 
 | Parameter | Type | Description |
 | :-- | :-- | :-- |
+| Running | string| empty |
 | USBConnected | boolean | USB Connected |
 | NTRIPConnected | boolean | NTRIP Connected |
 
@@ -42,6 +44,7 @@
 
 | Parameter | Type | Description |
 | :-- | :-- | :-- |
+| IsRunning| string| Asking if SynRTK App is running with empty string |
 | ConnectToUSBAndNTRIP| boolean | Connect to USB & NTRIP (true) or disconnect from USB & NTRIP (false) |
 | ConnectWhenUSBPluggedInOptionOn| boolean | Set the "ConnectWhenUSBPluggedIn" option as true or false |
 
