@@ -8,7 +8,7 @@
 
 | Parameter | Type | Description |
 | :-- | :-- | :-- |
-| Running | string| empty |
+| Running | boolean| true always |
 | USBConnected | boolean | USB Connected |
 | NTRIPConnected | boolean | NTRIP Connected |
 
