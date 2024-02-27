@@ -10,6 +10,7 @@
 | :-- | :-- | :-- |
 | Running | boolean| true always |
 | USBConnected | boolean | USB Connected |
+| BluetoothConnected | boolean | Bluetooth Connected |
 | NTRIPConnected | boolean | NTRIP Connected |
 
 # 2. Position: "com.synerex.syn_rtk.position"
