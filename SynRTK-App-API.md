@@ -46,7 +46,8 @@
 | Parameter | Type | Description |
 | :-- | :-- | :-- |
 | IsRunning| string| Ask if SynRTK App is running with empty string |
-| ConnectToUSBAndNTRIP| boolean | Connect to USB & NTRIP (true) or disconnect from USB & NTRIP (false) |
+| ConnectToUSBAndNTRIP| boolean | Connect to USB & NTRIP (true) or disconnect from USB & NTRIP (false).|
+| | | If no USB, it tries Bluetooth. |
 | ConnectWhenUSBPluggedInOptionOn| boolean | Set the "ConnectWhenUSBPluggedIn" option as true or false |
 
 # Example Code
