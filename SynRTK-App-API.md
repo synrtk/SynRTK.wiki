@@ -75,19 +75,25 @@
 
 **1. IsRunning**
 
+***Request***
 | Parameter | Type | Description |
 | :-- | :-- | :-- |
 | IsRunning | string| Ask if SynRTK App is running with empty string |
 
+***Response***
+| Parameter | Type | Description |
+| :-- | :-- | :-- |
+| Running | boolean| true always |
+
 **2. ConnectToUSBAndNTRIP**
 | Parameter | Type | Description |
 | :-- | :-- | :-- |
-| ConnectToUSBAndNTRIP| boolean | Connect to USB & NTRIP (true) or disconnect from USB & NTRIP (false).|
+| ConnectToUSBAndNTRIP| boolean | If true, connect to USB and NTRIP Server, if false, disconnect. |
 
 **3. ConnectWhenUSBPluggedInOptionOn**
 | Parameter | Type | Description |
 | :-- | :-- | :-- |
-| ConnectWhenUSBPluggedInOptionOn| boolean | Set the "ConnectWhenUSBPluggedIn" option as true or false |
+| ConnectWhenUSBPluggedInOptionOn| boolean | Set the "Connect at plugging USB In" option as true or false |
 
 # Example Code
 
