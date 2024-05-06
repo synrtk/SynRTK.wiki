@@ -2,6 +2,10 @@ SYN-RTK (Synerex-RTK)
 # 1. App 실행
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/614deb83-0876-4668-a601-99698647bc4a)  
 실행 후 권한 요청들에 대해 모두 허용  
+
+![image](https://github.com/synrtk/SynRTK/assets/149472847/b6f64ca4-8273-4d2e-8d1a-59c3391174c5)|![image](https://github.com/synrtk/SynRTK/assets/149472847/0f4115b0-88f8-446f-8f0a-da95b43fd6a8)|![image](https://github.com/synrtk/SynRTK/assets/149472847/69acbbca-cf55-4a73-9125-571b11476281)|
+---|---|---|
+
 # 2. 옵션 설정  
 ## 2.1 Home 화면 - 옵션 설정
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/ef8655cf-ae60-4b71-a306-e3eba93ef973)
@@ -43,13 +47,16 @@ SYN-RTK (Synerex-RTK)
 ## 3.1 USB로 연결 (선택1) 
 USB로 테블릿과 SYN-RTK 단말 연결 (USB-C to USB-C)  
 
-### 3.1.1  최초 연결 시 권한 요청에 대해 "항상 허용" 선택하여 허용
-![image](https://github.com/synrtk/SynRTK/assets/149472847/5b4b18e0-082d-4751-9ae4-9a998411ebf7)  
+### 3.1.1  연결 시 권한 요청에 대해 "허용" 선택하고, 항상 허용에 체크하지 않음
+
+![image](https://github.com/synrtk/SynRTK/assets/149472847/4b917de1-c699-40bc-9fb1-b5e7c6d5e520)
+
 
 ### 3.1.2 USB 클릭 -> Connect 버튼 -> Connected 확인
 연결이 완료되면 상단 USB 표식이 녹색으로 바뀜  
 데이터가 수신되면 청색 깜빡임
-![3 1 2](https://github.com/synrtk/SynRTK/assets/149472847/43f70510-9287-43a5-a3a4-a85498858638)|![image](https://github.com/synrtk/SynRTK/assets/149472847/2dd6369e-58ba-428a-99ff-151c43ce97b9)|![image](https://github.com/synrtk/SynRTK/assets/149472847/57647ce5-2d7a-4cc8-b440-5e94dd5a4743)|  
+
+![3 1 2](https://github.com/synrtk/SynRTK/assets/149472847/0e6b0370-2583-4814-b4dd-7b4fd4f7a128)|![image](https://github.com/synrtk/SynRTK/assets/149472847/2dd6369e-58ba-428a-99ff-151c43ce97b9)|![image](https://github.com/synrtk/SynRTK/assets/149472847/57647ce5-2d7a-4cc8-b440-5e94dd5a4743)|  
 ---|---|---|
 
 ## 3.2 Bluetooth로 연결 (선택2)
@@ -58,14 +65,15 @@ Bluetooth로 태블릿과 SYN-RTK 단말 연결
 ### 3.2.1 SynRTK 단말 블루투스 페어링
 최초 연결 시 먼저 테블릿에 SynRTK 단말을 페어링시킴  
 Bluetooth 클릭 후 Bluetooth 설정의 Open 클릭하여 진행 (또는 직접 안드로이드 단말의 블루투스 설정에서 페어링 진행)  
-  
-![image](https://github.com/synrtk/SynRTK/assets/149472847/8d9986b1-4c25-4029-b49b-70c6683a75be)|![image](https://github.com/synrtk/SynRTK/assets/149472847/c3f965d3-97f9-47d9-bc2d-c1bc7f716663)|![image](https://github.com/synrtk/SynRTK/assets/149472847/06b2f509-47fa-4cb7-893c-0430c810cf92)|
+
+![image](https://github.com/synrtk/SynRTK/assets/149472847/7541d4b0-8ace-4304-973f-f0e6638805fa)|![image](https://github.com/synrtk/SynRTK/assets/149472847/ea33fa93-d82f-4de7-b94a-42284618c3fe)|![image](https://github.com/synrtk/SynRTK/assets/149472847/c3f965d3-97f9-47d9-bc2d-c1bc7f716663)|
 ---|---|---|
 
 ### 3.2.2 Bluetooth 클릭 -> Connect 버튼 -> Connected 확인  
 연결이 완료되면 상단 Bluetooth 표식이 녹색으로 바뀜  
 데이터가 수신되면 청색 깜빡임
-![image](https://github.com/synrtk/SynRTK/assets/149472847/55583eee-fdbe-4262-9557-e19a96da3a12)|![image](https://github.com/synrtk/SynRTK/assets/149472847/a7d332e1-fd9e-42c1-b671-98acf14e6dea)|
+
+![image](https://github.com/synrtk/SynRTK/assets/149472847/b8ceb7ad-d8f6-4b2c-ae10-ffae866f51a4)|![image](https://github.com/synrtk/SynRTK/assets/149472847/88245b94-6ea1-45cf-9b0c-9094f17b437b)|
 ---|---|
 
 # 4 NTRIP 서버 연결 
@@ -73,5 +81,5 @@ Bluetooth 클릭 후 Bluetooth 설정의 Open 클릭하여 진행 (또는 직접
 ### -> URL/계정/마운트포인트는 입력된 대로 "Connect"만 클릭하여 연결  
 ### -> RTK 상태 Fixed로 바뀌는 것 확인  
 ### (주의: 두 단말에서 동시에 같은 계정 사용할 수 없음)
-![image](https://github.com/synrtk/SynRTK/assets/149472847/d0c16364-968f-4696-8f56-61ee5e9c2cd8)|![image](https://github.com/synrtk/SynRTK/assets/149472847/4deb7e79-c7d0-4226-8bb2-c072ad020200)
+![image](https://github.com/synrtk/SynRTK/assets/149472847/fbd466a3-8ce5-4680-b96f-2f1820e7cc19)|![image](https://github.com/synrtk/SynRTK/assets/149472847/4deb7e79-c7d0-4226-8bb2-c072ad020200)
 ---|---|
