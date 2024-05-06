@@ -142,6 +142,19 @@ class MainActivity : AppCompatActivity() {
                     val HDOP = intent.getDoubleExtra("HDOP", 0.0)
                     val VDOP = intent.getDoubleExtra("VDOP", 0.0)
                     val SpeedOverGround = intent.getDoubleExtra("SpeedOverGround", 0.0)
+                    val HRMS = intent.getStringExtra("HRMS")
+                    val VRMS = intent.getStringExtra("VRMS")
+                    val Z = intent.getStringExtra("Z")
+                    val X_mid = intent.getStringExtra("X_mid")
+                    val Y_mid = intent.getStringExtra("Y_mid")
+                    val X_west = intent.getStringExtra("X_west")
+                    val Y_west = intent.getStringExtra("Y_west")
+                    val X_east = intent.getStringExtra("X_east")
+                    val Y_east = intent.getStringExtra("Y_east")
+                    val X_east_sea = intent.getStringExtra("X_east_sea")
+                    val Y_east_sea = intent.getStringExtra("Y_east_sea")
+                    val X_utmk = intent.getStringExtra("X_utmk")
+                    val X_utmk = intent.getStringExtra("X_utmk")
 
                     text_data?.text = "UTC: $UTC\n" +
                             "Latitude: $Latitude\n" +
