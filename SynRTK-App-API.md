@@ -69,9 +69,9 @@
 | NMEA | string | NMEA (The National Marine Electronics Association) Message |
 
 # 4. Control: "com.synerex.syn_rtk.control"
-**SynRTK 앱 사용자가 브로드캐스트로 요청한다.**
+**SynRTK 앱을 이용하는 앱에서 브로드캐스트로 요청한다.**
 
-( A SynRTK app user makes a request via broadcast. )
+( The app that uses the SynRTK app makes a broadcast request. )
 
 **1. IsRunning**
 
