@@ -8,18 +8,36 @@ SYN-RTK (Synerex-RTK)
 
 |옵션|값|설명|
 |------|---|---|
-|Broadcast Status|ON/OFF|USB 또는 Bluetooth, NTRIP 서버와 연결 상태 브로드캐스팅|
-|Broadcast Position|ON/OFF|위성 신호를 수신하여 획득한 위치 정보 브로드캐스팅|
-|Broadcast NMEA|ON/OFF|위성 신호 NMEA 데이터 브로드캐스팅|
-|Connect when starting|ON/OFF| 앱 최초 실행 시, 기존 연결 정보로 연결|
-|Move back|ON/OFF|NTRIP까지 연결되면, Back으로 앱을 감춤|
+|Status|ON/OFF|USB 또는 Bluetooth, NTRIP 서버와 연결 상태 브로드캐스팅|
+|Position|ON/OFF|위성 신호를 수신하여 획득한 위치 정보 브로드캐스팅|
+|NMEA|ON/OFF|위성 신호 NMEA 데이터 브로드캐스팅|
+|Connect at running SynRTK|ON/OFF| 앱 실행 시, 기존 연결 정보로 연결|
+|Connect at plugging USB in|ON/OFF| USB 꽂으면, 장치에 연결 |
+|Move back|ON/OFF|NTRIP까지 연결되면, Back으로 SynRTK 앱을 감춤|
 |Position Log|텍스트|위치 정보 로그|
 |NMEA Log|텍스트|NMEA 데이터 로그|
-|Dev Log|텍스트|개발자 로그|  
-
 
 ## 2.2 Satellite 화면 - 위성 신호 세기 / 위치 표시
-![image](https://github.com/synrtk/SynRTK/assets/149472847/851c1202-a21b-4987-b98e-d4dcd42c60ae)  
+![image](https://github.com/synrtk/SynRTK/assets/149472847/c67f68fb-1603-4de8-ada0-5212f935da5a)
+
+|필드|설명|
+|------|---|
+|S. Used|사용되는 위성의 수|
+|PDOP|Position dilution of precision|
+|HDOP|Horizontal dilution of precision|
+|VDOP|Vertical dilution of precision|
+
+|DOP value|설명|
+|------|---|
+|<1|Ideal|
+|1-2|Excellent|
+|2-5|Good|
+|5-10|Moderate|
+|10-20|Fair|
+|>20|Poor|
+
+참고 https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation))
+
 
 # 3. SynRTK 단말 연결
 ## 3.1 USB로 연결 (선택1) 
