@@ -4,7 +4,8 @@ SYN-RTK (Synerex-RTK)
 실행 후 권한 요청들에 대해 모두 허용  
 # 2. 옵션 설정  
 ## 2.1 Home 화면 - 옵션 설정
-![image](https://github.com/synrtk/SynRTK/assets/149472847/d397c8a3-c5f9-4e1b-bf63-3b75f42a7b8f)  
+![image](https://github.com/synrtk/SynRTK/assets/149472847/ef8655cf-ae60-4b71-a306-e3eba93ef973)
+
 |옵션|값|설명|
 |------|---|---|
 |Broadcast Status|ON/OFF|USB 또는 Bluetooth, NTRIP 서버와 연결 상태 브로드캐스팅|
