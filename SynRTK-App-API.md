@@ -1,20 +1,34 @@
-**Status / Postion / NMEA** 세 종류의 데이터를 **Broadcast** 로 전달
+**1. Status / Postion / NMEA** 세 종류의 데이터를 **브로드캐스트** 로 전달
 
-**Control** 데이터를 **Broadcast** 로 수신하여 연결 제어
+( Three types of data: **Status / Postion / NMEA** are transmitted through **broadcast**. )
+
+**2. Control** 데이터를 **브로드캐스트** 로 수신하여 연결 제어
+
+( Connection is controlled by receiving **control** data via **broadcast**. )
 
 # 1. Status: "com.synerex.syn_rtk.status"
-* 연결 요청 시 주기적으로 USBConnected 등 Connection 상태를 브로드캐스팅 함
-* IsRunning 수신 시 응답으로 Running 한번 브로드캐스트
+**1. USB 또는 Bluetooth**로 장치 연결 시, 주기적으로 USBConnected 등 Connection 상태를 브로드캐스팅 함
+
+(When a connection request is made via USB or Bluetooth, the connection status is periodically broadcast.)
 
 | Parameter | Type | Description |
 | :-- | :-- | :-- |
-| Running | boolean| true always |
 | USBConnected | boolean | USB Connected |
 | BluetoothConnected | boolean | Bluetooth Connected |
 | NTRIPConnected | boolean | NTRIP Connected |
 
+**2. Control 데이터 IsRunning**을 브로드캐스트로 수신 시, 응답으로 Running 데이터를 브로드캐스로 한번 전송 함
+
+( When receiving control data IsRunning via Broadcast, Running data is transmitted once as a response via Broadcast. )
+
+| Parameter | Type | Description |
+| :-- | :-- | :-- |
+| Running | boolean| true always |
+
 # 2. Position: "com.synerex.syn_rtk.position"
-* 위치 정보를 브로드캐스팅 함
+**위치 정보를 주기적으로 브로드캐스팅 함**
+
+( Broadcasts location information periodically. )
 
 | Parameter | Type | Description |
 | :-- | :-- | :-- |
@@ -34,7 +48,9 @@
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/f34bdcfa-e191-42d9-b576-92241a79510e)
 
 # 3. NMEA: "com.synerex.syn_rtk.nmea"
-* NMEA 스트링을 브로드캐스팅 함
+**NMEA 데이터를 주기적으로 브로드캐스팅 함**
+
+( Broadcasts NMEA data periodically. )
 
 | Parameter | Type | Description |
 | :-- | :-- | :-- |
