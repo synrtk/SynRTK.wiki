@@ -69,13 +69,24 @@
 | NMEA | string | NMEA (The National Marine Electronics Association) Message |
 
 # 4. Control: "com.synerex.syn_rtk.control"
-수신 데이터에 따른 연결 제어
+**SynRTK 앱 사용자가 브로드캐스트로 요청한다.**
+
+( A SynRTK app user makes a request via broadcast. )
+
+**1. IsRunning**
 
 | Parameter | Type | Description |
 | :-- | :-- | :-- |
-| IsRunning| string| Ask if SynRTK App is running with empty string |
+| IsRunning | string| Ask if SynRTK App is running with empty string |
+
+**2. ConnectToUSBAndNTRIP**
+| Parameter | Type | Description |
+| :-- | :-- | :-- |
 | ConnectToUSBAndNTRIP| boolean | Connect to USB & NTRIP (true) or disconnect from USB & NTRIP (false).|
-| | | If no USB, it tries Bluetooth. |
+
+**3. ConnectWhenUSBPluggedInOptionOn**
+| Parameter | Type | Description |
+| :-- | :-- | :-- |
 | ConnectWhenUSBPluggedInOptionOn| boolean | Set the "ConnectWhenUSBPluggedIn" option as true or false |
 
 # Example Code
