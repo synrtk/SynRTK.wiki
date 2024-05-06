@@ -44,8 +44,20 @@
 | HDOP | double | Horizontal Dilution of Precision |
 | VDOP | double | Vertical Dilution of Precision |
 | SpeedOverGround | double | speed over ground |
+| HRMS| string | the horizontal accuracy of current point |
+| VRMS| string | the vertical accuracy of current point |
+| Z | string | KNGeoid18 모델을 이용하여 구한 표고 |
+| X_mid | string | TM-중부원점 좌표 X |
+| Y_mid | string | TM-중부원점 좌표 Y |
+| X_west | string | TM-서부원점 좌표 X |
+| Y_west | string | TM-서부원점 좌표 Y |
+| X_east | string | TM-동부원점 좌표 X |
+| Y_east | string | TM-동부원점 좌표 Y |
+| X_east_sea | string | TM-동해원점 좌표 X |
+| Y_east_sea | string | TM-동해원점 좌표 Y |
+| X_utmk | string | UTM-K 좌표 X |
+| Y_utmk | string | UTM-K 좌표 Y |
 
-![image](https://github.com/synrtk/SynRTK/assets/149472847/f34bdcfa-e191-42d9-b576-92241a79510e)
 
 # 3. NMEA: "com.synerex.syn_rtk.nmea"
 **NMEA 데이터를 주기적으로 브로드캐스팅 함**
