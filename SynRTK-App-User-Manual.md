@@ -21,6 +21,12 @@ SYN-RTK (Synerex-RTK)
 |Position Log|텍스트|위치 정보 로그|
 |NMEA Log|텍스트|NMEA 데이터 로그|
 
+## 2.1.1 NTRIP 서버 설정
+### SynRTK 단말에 내장된 NTRIP Account 사용하거나 외부 NTRIP Account 사용
+
+![image](https://github.com/synrtk/SynRTK/assets/149472847/043ef82f-a79c-4c77-bad1-b36c2da87000)|![image](https://github.com/synrtk/SynRTK/assets/149472847/baa21ae1-bd4d-49e9-9cd3-81eb3f165da9)|![image](https://github.com/synrtk/SynRTK/assets/149472847/ad0a9724-20c4-4f9b-9362-1452a023a92d)
+---|---|---|
+
 ## 2.2 Satellite 화면 - 위성 신호 세기 / 위치 표시
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/c67f68fb-1603-4de8-ada0-5212f935da5a)
 
@@ -74,12 +80,4 @@ Bluetooth 클릭 후 Bluetooth 설정의 Open 클릭하여 진행 (또는 직접
 데이터가 수신되면 청색 깜빡임
 
 ![image](https://github.com/synrtk/SynRTK/assets/149472847/b8ceb7ad-d8f6-4b2c-ae10-ffae866f51a4)|![image](https://github.com/synrtk/SynRTK/assets/149472847/88245b94-6ea1-45cf-9b0c-9094f17b437b)|
----|---|
-
-# 4 NTRIP 서버 연결 
-### NTRIP 클릭
-### -> URL/계정/마운트포인트는 입력된 대로 "Connect"만 클릭하여 연결  
-### -> RTK 상태 Fixed로 바뀌는 것 확인  
-### (주의: 두 단말에서 동시에 같은 계정 사용할 수 없음)
-![image](https://github.com/synrtk/SynRTK/assets/149472847/fbd466a3-8ce5-4680-b96f-2f1820e7cc19)|![image](https://github.com/synrtk/SynRTK/assets/149472847/4deb7e79-c7d0-4226-8bb2-c072ad020200)
 ---|---|
