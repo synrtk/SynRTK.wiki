@@ -15,11 +15,11 @@ Allow all permission requests after execution
 |Status|ON/OFF|Broadcasts connection status to NTRIP server via USB or Bluetooth|
 |Position|ON/OFF|Broadcasts location information obtained by receiving satellite signals|
 |NMEA|ON/OFF|Broadcasts NMEA data for satellite signals |
-|Connect at running SynRTK|ON/OFF| When running the app, connect with existing connection information|
-|Connect at plugging USB in|ON/OFF| When you plug in the USB, it connects to the device. |
-|Move back|ON/OFF|Once connected to NTRIP, hide the SynRTK app with Back|
-|Position Log|String|Show location information|
-|NMEA Log|String|Show NMEA data log|
+|Connect at running SynRTK|ON/OFF| Connects with existing connection information when running the app.|
+|Connect at plugging USB in|ON/OFF| Connects to the device when you plug in the USB. |
+|Move back|ON/OFF|Hides the SynRTK app with Back when connected to NTRIP|
+|Position Log|String|Shows location information|
+|NMEA Log|String|Shows NMEA data log|
 
 ## 2.1.1 NTRIP Server Configuration
 ### Use the NTRIP Account built into the SynRTK terminal or use an external NTRIP Account
