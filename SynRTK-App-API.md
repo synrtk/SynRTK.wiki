@@ -1,15 +1,9 @@
-**1. Status / Postion / NMEA** 세 종류의 데이터를 **브로드캐스트** 로 전달
+**1. Transmit three types of data: Status / Position / NMEA via broadcast**
 
-( Three types of data: **Status / Postion / NMEA** are transmitted through **broadcast**. )
-
-**2. Control** 데이터를 **브로드캐스트** 로 수신하여 연결 제어
-
-( Connection is controlled by receiving **control** data via **broadcast**. )
+**2. Control connection by receiving control data as broadcast**
 
 # 1. Status: "com.synerex.syn_rtk.status"
-**1. USB 또는 Bluetooth**로 장치 연결 시, 주기적으로 USBConnected 등 Connection 상태를 브로드캐스팅 함
-
-(When a connection request is made via USB or Bluetooth, the connection status is periodically broadcast.)
+**1. When connecting a device via USB or Bluetooth, it periodically broadcasts the connection status, such as USBConnected.**
 
 | Parameter | Type | Description |
 | :-- | :-- | :-- |
@@ -17,18 +11,14 @@
 | BluetoothConnected | boolean | Bluetooth Connected |
 | NTRIPConnected | boolean | NTRIP Connected |
 
-**2. Control 데이터 IsRunning**을 브로드캐스트로 수신 시, 응답으로 Running 데이터를 브로드캐스로 한번 전송 함
-
-( When receiving control data IsRunning via Broadcast, Running data is transmitted once as a response via Broadcast. )
+**2. When control data IsRunning is received as a broadcast, Running data is transmitted once as a broadcast in response.**
 
 | Parameter | Type | Description |
 | :-- | :-- | :-- |
 | Running | boolean| true always |
 
 # 2. Position: "com.synerex.syn_rtk.position"
-**위치 정보를 주기적으로 브로드캐스팅 함**
-
-( Broadcasts location information periodically. )
+**Broadcasts location information periodically**
 
 | Parameter | Type | Description |
 | :-- | :-- | :-- |
@@ -46,32 +36,28 @@
 | SpeedOverGround | double | speed over ground |
 | HRMS| string | the horizontal accuracy of current point |
 | VRMS| string | the vertical accuracy of current point |
-| Z | string | KNGeoid18 모델을 이용하여 구한 표고 |
-| X_mid | string | TM-중부원점 좌표 X |
-| Y_mid | string | TM-중부원점 좌표 Y |
-| X_west | string | TM-서부원점 좌표 X |
-| Y_west | string | TM-서부원점 좌표 Y |
-| X_east | string | TM-동부원점 좌표 X |
-| Y_east | string | TM-동부원점 좌표 Y |
-| X_east_sea | string | TM-동해원점 좌표 X |
-| Y_east_sea | string | TM-동해원점 좌표 Y |
-| X_utmk | string | UTM-K 좌표 X |
-| Y_utmk | string | UTM-K 좌표 Y |
+| Z | string | Elevation obtained using the KNGeoid18 model (KNGeoid18 모델을 이용하여 구한 표고) |
+| X_mid | string | TM-Central Origin Coordinate X (TM-중부원점 좌표 X) |
+| Y_mid | string | TM-Central Origin Coordinate Y (TM-중부원점 좌표 Y) |
+| X_west | string | TM-Western Origin Coordinate X (TM-서부원점 좌표 X) |
+| Y_west | string | TM-Western Origin Coordinate Y (TM-서부원점 좌표 Y) |
+| X_east | string | TM-Eastern origin coordinate X (TM-동부원점 좌표 X) |
+| Y_east | string | TM-Eastern origin coordinate Y (TM-동부원점 좌표 Y) |
+| X_east_sea | string | TM-East Sea Origin Coordinates X (TM-동해원점 좌표 X) |
+| Y_east_sea | string | TM-East Sea Origin Coordinates Y (TM-동해원점 좌표 Y) |
+| X_utmk | string | UTM-K coordinate X (UTM-K 좌표 X) |
+| Y_utmk | string | UTM-K coordinate Y (UTM-K 좌표 Y) |
 
 
 # 3. NMEA: "com.synerex.syn_rtk.nmea"
-**NMEA 데이터를 주기적으로 브로드캐스팅 함**
-
-( Broadcasts NMEA data periodically. )
+**Broadcasts NMEA data periodically**
 
 | Parameter | Type | Description |
 | :-- | :-- | :-- |
 | NMEA | string | NMEA (The National Marine Electronics Association) Message |
 
 # 4. Control: "com.synerex.syn_rtk.control"
-**SynRTK 앱을 이용하는 앱에서 브로드캐스트로 요청한다.**
-
-( The app that uses the SynRTK app makes a broadcast request. )
+**Requests are made using broadcast from apps that use the SynRTK app.**
 
 **1. IsRunning**
 
