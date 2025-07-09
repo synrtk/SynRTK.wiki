@@ -27,6 +27,7 @@
 | Longitude | string | Longitude |
 | FixMode | string | No Fix, 3D, Fixed, Float |
 | SatellitesUsed | int | Number of Satellites used for Navigation |
+| SatellitesInView | int | Number of Satellites in view |
 | AltitudeMsl | double | Altitude (above mean sea level) |
 | GeoidSeperation | double | Geoid Seperation = HAE(Height Above Ellipsoid) - MSL(Mean Sea Level) |
 | AgeOfDifferentialCorrections | double | Age of Differential Corrections |
