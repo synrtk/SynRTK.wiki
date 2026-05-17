@@ -25,7 +25,7 @@
 | UTC | String | Universal time coordinated |
 | Latitude | string | Latitude |
 | Longitude | string | Longitude |
-| FixMode | string | No Fix, 3D, Fixed, Float |
+| FixMode | string | No Fix, 3DFix, DGNSS, RTK Fixed, RTK Float |
 | SatellitesUsed | int | Number of Satellites used for Navigation |
 | SatellitesInView | int | Number of Satellites in view |
 | AltitudeMsl | double | Altitude (above mean sea level) |
